@@ -1,0 +1,217 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    background: linear-gradient(120deg, #8a58a8, #4a90cf);
+}
+
+.site-header {
+    padding: 10px 20px;
+    background: #fff;              
+}
+
+.logo {
+    height: 50px;                  
+    width: auto;                   
+}
+.logo {
+    mix-blend-mode: multiply;
+}
+.logo {
+    border: 3px solid red;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: white;
+    max-width: 1100px;         
+    margin: 40px auto;          
+    padding: 30px 50px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #a0237f, #6a2a9a, #3f5fb5);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+    position: relative;      
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 2rem;
+    font-weight: normal;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 0.85rem;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+
+.hero-box {
+    display: grid;
+    grid-template-columns: 1fr 340px;   
+    gap: 40px 70px;
+    padding: 60px 40px 0 0;
+}
+
+.hero-box > h2 {
+    font-size: 2.2rem;
+    font-weight: normal;
+    margin-top: 50px;
+}
+
+.hero-box > p {
+    line-height: 1.7;
+    max-width: 440px;
+}
+
+
+body::after {
+    content: "GARAGE & PARTS";
+    position: absolute;
+    top: 130px;
+    right: 25px;
+    writing-mode: vertical-rl;
+    letter-spacing: 6px;
+    font-size: 0.75rem;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;     
+    gap: 16px;
+    align-self: start;
+    padding: 30px;
+    background: white;
+    color: #3b2a52;
+    border-radius: 8px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+
+form::before {
+    content: "MOTOFIX LOGIN";
+    text-align: center;
+    font-weight: bold;
+    color: #8a2b94;
+}
+
+footer form::before {
+    content: "SEND INQUIRY";
+}
+
+.hero-box > form {
+    grid-column: 2;
+    grid-row: 1 / 3;
+}
+
+
+input,
+textarea {
+    border: none;
+    border-bottom: 1px solid #ccc;
+    padding: 10px 4px;
+    font-family: inherit;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-bottom-color: #8a2b94;
+}
+
+
+button {
+    padding: 12px;
+    border: none;
+    background: #8a2b94;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4a1a7a;
+}
+
+footer {
+    grid-column: 1 / 3;         
+    display: flex;
+    justify-content: space-between;
+    gap: 70px;
+    padding-top: 40px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+footer h2 {
+    font-size: 1.5rem;
+    font-weight: normal;
+    margin: 0 0 12px;
+}
+
+footer p {
+    line-height: 2;
+}
+
+footer form {
+    width: 340px;
+}
+
+
+body > hr {
+    margin: 40px 0 15px;
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+body > p {
+    text-align: center;
+    font-size: 0.8rem;
+}
+
+
+@media (max-width: 800px) {
+    body {
+        margin: 10px;
+        padding: 20px;
+    }
+
+    header,
+    footer {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .hero-box {
+        grid-template-columns: 1fr;
+        padding-right: 0;
+    }
+
+    .hero-box > form,
+    footer {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    footer form {
+        width: 100%;
+    }
+
+    body::after {
+        display: none;
+    }
+}
