@@ -5,7 +5,23 @@
       --panel: #ffffff;
     }
 
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logO {
+      height: 100px;
+      width: 100px;
+      margin-right: 20px;
+
+    }
+
 
     body {
       margin: 0;
@@ -16,27 +32,37 @@
     }
 
     .box p {
-    margin: 20px;
-    font-weight: normal;   /* removes the bold from <b> if you want that */
-    line-height: 1.6;
-}
+      margin: 20px;
+      font-weight: normal;
+      /* removes the bold from <b> if you want that */
+      line-height: 1.6;
+    }
 
     .card img {
-    width: 100%;
-    height: 140px;
-    object-fit: cover;
-    opacity: 1;
-}
+      width: 100%;
+      height: 140px;
+      object-fit: cover;
+      opacity: 1;
+    }
 
-    
-    section, header, footer {
+
+    section,
+    header,
+    footer {
       max-width: 900px;
       margin: 0 auto;
       padding: 32px 20px;
     }
 
-    h1 { font-size: 2.2rem; margin: 0 0 8px; }
-    h2 { font-size: 1.5rem; margin: 0 0 16px; }
+    h1 {
+      font-size: 2.2rem;
+      margin: 0 0 8px;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin: 0 0 16px;
+    }
 
     .button {
       display: inline-block;
@@ -48,7 +74,7 @@
       font-weight: bold;
     }
 
-    
+
     .cards {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -62,13 +88,20 @@
       padding: 16px;
     }
 
-    .price { color: var(--accent); font-weight: bold; }
+    .price {
+      color: var(--accent);
+      font-weight: bold;
+    }
 
-    input, textarea {
+    input,
+    textarea {
       width: 100%;
       padding: 10px;
       margin-bottom: 12px;
       font-size: 1rem;
     }
 
-    footer { font-size: 0.9rem; color: #555; }
+    footer {
+      font-size: 0.9rem;
+      color: #555;
+    }
